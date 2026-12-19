@@ -15,7 +15,7 @@ const download =
   '<a class="primary" href="./downloads/ManipurBuildmart.apk" download>Download Android APK</a>';
 function installHelp() {
   modal(
-    "<h2>Get the app</h2><h3>Android</h3><p>The Android preview requires a store account. Online sign-in is not connected yet. You can browse the complete catalog here without signing in.</p>" +
+    "<h2>Get the app</h2><h3>Android</h3><p>Download the APK and sign in with the account provided by the showroom. You can also browse here without signing in.</p>" +
       download +
       "<h3>iPhone</h3><p>In Safari or Chrome, tap Share, then Add to Home Screen. If shown, enable Open as Web App and tap Add.</p>" +
       (installEvent
@@ -168,4 +168,3 @@ document.addEventListener("click", async (e) => {
     }
   }
 });
-

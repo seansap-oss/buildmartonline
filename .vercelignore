@@ -1,0 +1,15 @@
+data/
+qa/
+.env*
+android/
+node_modules/
+dist/
+*.jpg
+*.p12
+*.keystore
+*.jks
+*.key
+*.pem
+*.log
+*.idsig
+

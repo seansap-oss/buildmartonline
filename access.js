@@ -1,18 +1,18 @@
 const crypto = require("node:crypto");
 const derive = require("node:util").promisify(crypto.scrypt);
-const sessions = new Map(),
+const localSessions = new Map(),
   attempts = new Map();
 const ttl = 7 * 86400000;
 const native = (req) =>
   /BuildmartAndroid\//.test(req.headers["user-agent"] || "");
 const token = (req) =>
   /(?:^|;\s*)mbsession=([a-f0-9]{64})/.exec(req.headers.cookie || "")?.[1];
-function current(req) {
+function current(req, sessions = localSessions) {
   let session = sessions.get(token(req));
   if (session?.until > Date.now()) return session;
   sessions.delete(token(req));
 }
-function access(read, save) {
+function access(read, save, sessions = localSessions) {
   const users = () => read("accounts.json", []);
   const list = () => users().map(({ username, id }) => ({ username, id }));
   function cookie(res, t, age) {
@@ -27,7 +27,7 @@ function access(read, save) {
   }
   return async function (req, res, path, body, reply) {
     if (path === "/api/session")
-      return reply({ username: current(req)?.username || null });
+      return reply({ username: current(req, sessions)?.username || null });
     if (path === "/api/logout") {
       sessions.delete(token(req));
       cookie(res, "", 0);

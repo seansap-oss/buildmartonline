@@ -13,3 +13,4 @@ android/build/
 *.log
 .vercel/
 .DS_Store
+dist/

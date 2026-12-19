@@ -158,7 +158,7 @@ http
             ? "admin.html"
             : path.slice(1);
       if (
-        !/^(manifest\.webmanifest|sw\.js|mobile\.js|assets\/qr.js|index.html|admin.html|style.css|app.js|admin.js|common.js|assets\/[\w.-]+\.(png|webp|css|woff2|svg))$/.test(
+        !/^(manifest\.webmanifest|sw\.js|mobile\.js|assets\/qr.js|index.html|admin.html|style.css|storefront.js|admin.js|common.js|assets\/[\w.-]+\.(png|webp|css|woff2|svg))$/.test(
           file,
         ) ||
         !fs.existsSync(file)

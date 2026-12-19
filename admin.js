@@ -41,7 +41,7 @@ function auth() {
   sessionStorage.removeItem("mbKey");
   $("header").innerHTML = '<a href="/">← Storefront</a>';
   main.innerHTML =
-    '<form class="auth"><h2>Staff sign in</h2><p>Use the local key in data/admin-key.txt.</p>' +
+    '<form class="auth"><h2>Staff sign in</h2><p>Enter your private store admin key.</p>' +
     field("key", "", "password", "Admin key") +
     '<button class="primary">Sign in</button><p id="error"></p></form>';
   $(".auth").onsubmit = (e) => {
@@ -226,12 +226,12 @@ async function appAccess(area) {
   const url =
     location.protocol === "https:"
       ? location.origin + "/"
-      : "https://seansap-oss.github.io/buildmartonline/";
+      : "https://buildmartonline1.vercel.app/";
   const qr = qrcode(0, "M");
   qr.addData(url);
   qr.make();
   area.innerHTML = `<div class="panel"><div><h3>Android accounts</h3><p>Web visitors can browse without an account.</p><form id="adduser">${field("username")} ${field("password", "", "password", "Password (8 or more characters)")}<button class="primary">Create account</button></form><div id="accounts"></div></div>
- <div class="poster"><h3>Scan to browse</h3>${qr.createSvgTag({ scalable: true })}<a href="${url}">${url}</a><p><button class="primary" id="print">Print QR code</button></p><a download href="./downloads/ManipurBuildmart.apk">Download Android APK</a><p>iPhone users can choose Share → Add to Home Screen.</p>${location.protocol === "http:" ? "<p>Local accounts apply to this server only. The release APK needs an HTTPS server in store.json.</p>" : ""}</div></div>`;
+ <div class="poster"><h3>Scan to browse</h3>${qr.createSvgTag({ scalable: true })}<a href="${url}">${url}</a><p><button class="primary" id="print">Print QR code</button></p><a download href="./downloads/ManipurBuildmart.apk">Download Android APK</a><p>iPhone users can choose Share → Add to Home Screen.</p>${location.protocol === "http:" ? "<p>Local accounts apply to this server only. The release APK uses the live store.</p>" : ""}</div></div>`;
   $("#print").onclick = () => print();
   function show(users) {
     if (!$("#accounts")) return;

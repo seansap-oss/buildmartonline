@@ -2,10 +2,13 @@
   "name": "manipur-buildmart",
   "private": true,
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js"
+    "dev": "node local.cjs",
+    "start": "node local.cjs"
   },
   "engines": {
     "node": ">=22"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.0"
   }
 }

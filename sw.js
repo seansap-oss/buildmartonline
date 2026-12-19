@@ -1,4 +1,4 @@
-const version = "buildmart-v1";
+const version = "buildmart-v2";
 const base = new URL(self.registration.scope);
 self.addEventListener("install", (event) =>
   event.waitUntil(
@@ -6,7 +6,7 @@ self.addEventListener("install", (event) =>
       const cache = await caches.open(version);
       await cache.addAll([
         "./",
-        "./app.js",
+        "./storefront.js",
         "./mobile.js",
         "./common.js",
         "./style.css",
@@ -34,7 +34,7 @@ self.addEventListener("fetch", (e) => {
     e.request.method !== "GET" ||
     u.origin !== base.origin ||
     !u.pathname.startsWith(base.pathname) ||
-    !/^($|index\.html$|app\.js$|style\.css$|common\.js$|mobile\.js$|seed\.json$|assets\/|manifest\.webmanifest$)/.test(
+    !/^($|index\.html$|storefront\.js$|style\.css$|common\.js$|mobile\.js$|api\/site$|assets\/|manifest\.webmanifest$)/.test(
       path,
     )
   )
@@ -44,7 +44,7 @@ self.addEventListener("fetch", (e) => {
       const cache = await caches.open(version);
       try {
         const result = await fetch(e.request);
-        if (result.ok) await cache.put(e.request, result.clone());
+        if (result.ok && !e.request.headers.get("X-Admin-Key")) await cache.put(e.request, result.clone());
         return result;
       } catch {
         return (await cache.match(e.request)) || Response.error();

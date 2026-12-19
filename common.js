@@ -1,3 +1,5 @@
+if (location.hostname === "seansap-oss.github.io")
+  location.replace("https://buildmartonline1.vercel.app/" + location.hash);
 const $ = (q) => document.querySelector(q),
   esc = (v) =>
     String(v ?? "")
@@ -32,15 +34,12 @@ const money = (p) =>
   (["Tiles", "Marble", "Granite"].includes(p.category) ? " / sq ft" : "");
 let site;
 async function api(route, data, key = "") {
-  if (location.hostname.endsWith(".github.io")) {
-    if (route === "site")
-      return (await fetch("./seed.json", { cache: "no-store" })).json();
-    throw Error("This preview does not accept visit requests yet.");
-  }
   const r = await fetch("./api/" + route, {
     headers: { "Content-Type": "application/json", "X-Admin-Key": key },
     ...(data ? { method: "POST", body: JSON.stringify(data) } : {}),
   });
+  if (r.status === 413)
+    throw Error("Upload is too large. Use smaller photos and try again.");
   const v = await r.json();
   if (!r.ok) throw Error(v);
   return v;

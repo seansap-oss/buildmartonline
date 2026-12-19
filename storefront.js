@@ -170,13 +170,6 @@ function drawer(k) {
 }
 const booking = '<button class="primary" data-do="book">Book a visit</button>';
 function book() {
-  if (location.hostname.endsWith(".github.io")) {
-    modal(
-      "<h2>Visit the showroom</h2><p>Online booking is not connected yet. Show your selection to a member of staff.</p>" +
-        contact(),
-    );
-    return;
-  }
   modal(
     `<h2>Request a visit</h2><p>${bag.length ? "Your agent will receive this selection along with your request." : "Choose a preferred showroom time."}</p>${bag.map((id) => "<p>• " + esc(find(id).name) + "</p>").join("")}<form id="visit"><label>Your name<input name="name" required maxlength="100"></label><label>Phone number<input type="tel" name="phone" required pattern="[+0-9 ]{7,20}"></label><label>Preferred date and time (IST)<input type="datetime-local" name="time" required></label><button class="primary">Send request</button></form>`,
   );
