@@ -24,6 +24,19 @@ public class MainActivity extends Activity {
         connect();
     }
 
+    private void display(View content) {
+        FrameLayout frame = new FrameLayout(this);
+        frame.setBackgroundColor(0xff1b365d);
+        frame.addView(content, new FrameLayout.LayoutParams(-1,-1));
+        frame.setOnApplyWindowInsetsListener((v, ins) -> {
+            v.setPadding(ins.getSystemWindowInsetLeft(), ins.getSystemWindowInsetTop(),
+                         ins.getSystemWindowInsetRight(), ins.getSystemWindowInsetBottom());
+            return ins.consumeSystemWindowInsets();
+        });
+        setContentView(frame);
+        frame.requestApplyInsets();
+    }
+
     private void message(String info, boolean retry) {
         LinearLayout box = new LinearLayout(this);
         box.setOrientation(LinearLayout.VERTICAL);
@@ -48,7 +61,7 @@ public class MainActivity extends Activity {
             button.setOnClickListener(v -> connect());
             box.addView(button);
         }
-        setContentView(box);
+        display(box);
     }
 
     private void connect() {
@@ -82,10 +95,6 @@ public class MainActivity extends Activity {
     private void open(String base) {
         origin = base;
         web = new WebView(this);
-        web.setOnApplyWindowInsetsListener((v,ins)->{
-            v.setPadding(ins.getSystemWindowInsetLeft(),ins.getSystemWindowInsetTop(),ins.getSystemWindowInsetRight(),ins.getSystemWindowInsetBottom());
-            return ins.consumeSystemWindowInsets();
-        });
         WebSettings settings = web.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -107,7 +116,7 @@ public class MainActivity extends Activity {
                 if(r.isForMainFrame()) {web=null;message("The store is unavailable. Please reconnect and try again.",true);}
             }
         });
-        setContentView(web);
+        display(web);
         web.loadUrl(origin+"/app");
     }
 
