@@ -19,6 +19,7 @@ $source=Get-Content android/MainActivity.java -Raw
 if($Emulator){
  $manifest=$manifest.Replace('in.manipur.buildmart','in.manipur.buildmart.preview').Replace('usesCleartextTraffic="false"','usesCleartextTraffic="true"')
  $source=$source.Replace('in.manipur.buildmart','in.manipur.buildmart.preview').Replace('TEST_ORIGIN = ""','TEST_ORIGIN = "http://10.0.2.2:4189"')
+ New-Item -ItemType Directory -Force "$env:TEMP/mbcheck" | Out-Null
  $output="$env:TEMP/mbcheck/preview.apk"
 }
 [IO.File]::WriteAllText("$tempDir/AndroidManifest.xml",$manifest)
