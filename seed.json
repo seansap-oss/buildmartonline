@@ -1,0 +1,264 @@
+{
+  "name": "Manipur Buildmart",
+  "logo": "",
+  "header": "#1b365d",
+  "footer": "#1b365d",
+  "address": "Imphal, Manipur",
+  "phone": "",
+  "email": "",
+  "Instagram": "https://www.instagram.com/",
+  "Facebook": "https://www.facebook.com/",
+  "YouTube": "https://www.youtube.com/",
+  "slides": [
+    {
+      "title": "Manipur Buildmart",
+      "caption": "Tiles • Stone • Bathware",
+      "label": "Explore the collection",
+      "image": "assets/0.webp",
+      "category": "All"
+    },
+    {
+      "title": "Kitchen & Laundry",
+      "caption": "Made for everyday living",
+      "label": "Shop kitchens",
+      "image": "assets/1.webp",
+      "category": "Kitchen"
+    },
+    {
+      "title": "Home Spa",
+      "caption": "Your personal retreat",
+      "label": "Explore baths",
+      "image": "assets/3.webp",
+      "category": "Baths"
+    },
+    {
+      "title": "Outdoor Showers",
+      "caption": "Open-air living",
+      "label": "Shop showers",
+      "image": "assets/5.webp",
+      "category": "Showers"
+    }
+  ],
+  "promos": [
+    {
+      "title": "Tapware",
+      "caption": "Brushed bronze",
+      "image": "assets/36.webp",
+      "category": "Tapware"
+    },
+    {
+      "title": "Designer Tiles",
+      "caption": "Wall & floor",
+      "image": "assets/61.webp",
+      "category": "Tiles"
+    },
+    {
+      "title": "Natural Stone",
+      "caption": "Marble & granite",
+      "image": "assets/23.webp",
+      "category": "Stone"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "brand": "Burazzo",
+      "name": "Inset Single Bowl Sink 650mm Titanium Bronze",
+      "category": "Kitchen",
+      "price": 18990,
+      "image": "assets/10.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "2",
+      "brand": "Nexa",
+      "name": "Smart Floor Mounted Toilet",
+      "category": "Toilets",
+      "price": 42990,
+      "image": "assets/13.webp",
+      "sale": true,
+      "stock": true
+    },
+    {
+      "id": "3",
+      "brand": "Symmetry",
+      "name": "Freestanding Basin Spout Champagne Gold",
+      "category": "Tapware",
+      "price": 11500,
+      "image": "assets/16.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "4",
+      "brand": "Lorenzo",
+      "name": "Arched Frameless LED Mirror",
+      "category": "Mirrors",
+      "price": 9800,
+      "image": "assets/19.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "5",
+      "brand": "Kajaria",
+      "name": "Sandstone Beige Floor Tile",
+      "category": "Tiles",
+      "price": 92,
+      "image": "assets/marble_tiles.webp",
+      "sale": true,
+      "stock": true
+    },
+    {
+      "id": "6",
+      "brand": "Makrana",
+      "name": "Honey Gold Marble",
+      "category": "Marble",
+      "price": 320,
+      "image": "assets/marble_01.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "7",
+      "brand": "Classic Stone",
+      "name": "Midnight Grey Granite",
+      "category": "Granite",
+      "price": 185,
+      "image": "assets/granite_tile.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "8",
+      "brand": "Fuji",
+      "name": "Japanese Soaking Bath",
+      "category": "Baths",
+      "price": 51990,
+      "image": "assets/25.webp",
+      "sale": true,
+      "stock": false
+    },
+    {
+      "id": "9",
+      "brand": "Lorenzo",
+      "name": "Walnut Double Vanity",
+      "category": "Vanities",
+      "price": 28700,
+      "image": "assets/20.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "10",
+      "brand": "Eden",
+      "name": "Freestanding Round Basin",
+      "category": "Basins",
+      "price": 12900,
+      "image": "assets/17.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "11",
+      "brand": "Symmetry",
+      "name": "Hand Shower Brushed Brass",
+      "category": "Showers",
+      "price": 4100,
+      "image": "assets/31.webp",
+      "sale": true,
+      "stock": true
+    },
+    {
+      "id": "12",
+      "brand": "Symmetry",
+      "name": "Brass Paper Holder with Shelf",
+      "category": "Accessories",
+      "price": 3100,
+      "image": "assets/28.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "13",
+      "brand": "Eden",
+      "name": "Gold Framed Mirror",
+      "category": "Mirrors",
+      "price": 7500,
+      "image": "assets/22.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "14",
+      "brand": "Somany",
+      "name": "Earth Mosaic Wall Tile",
+      "category": "Tiles",
+      "price": 115,
+      "image": "assets/marble_mosaic_tiles.webp",
+      "sale": true,
+      "stock": true
+    },
+    {
+      "id": "15",
+      "brand": "Classic Stone",
+      "name": "Coffee Brown Granite",
+      "category": "Granite",
+      "price": 225,
+      "image": "assets/granite_tile_02.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "16",
+      "brand": "Deccan",
+      "name": "Smoky Taupe Granite",
+      "category": "Granite",
+      "price": 198,
+      "image": "assets/granite_tile_03.webp",
+      "sale": false,
+      "stock": false
+    },
+    {
+      "id": "17",
+      "brand": "Nexa",
+      "name": "Matte Black Shower Set",
+      "category": "Showers",
+      "price": 12950,
+      "image": "assets/51.webp",
+      "sale": true,
+      "stock": true
+    },
+    {
+      "id": "18",
+      "brand": "Eden",
+      "name": "Oak Wall Hung Vanity",
+      "category": "Vanities",
+      "price": 24900,
+      "image": "assets/23.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "19",
+      "brand": "Symmetry",
+      "name": "Pull Down Kitchen Mixer",
+      "category": "Kitchen",
+      "price": 16500,
+      "image": "assets/36.webp",
+      "sale": false,
+      "stock": true
+    },
+    {
+      "id": "20",
+      "brand": "Symmetry",
+      "name": "Wall Mounted Basin Mixer",
+      "category": "Tapware",
+      "price": 7900,
+      "image": "assets/39.webp",
+      "sale": true,
+      "stock": true
+    }
+  ]
+}
